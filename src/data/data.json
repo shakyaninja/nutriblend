@@ -1,0 +1,42 @@
+{
+  "company_details": {
+    "name": "Nutriblend Health",
+    "slogans": [
+      "Nourish & Care"
+    ],
+    "parent_company": "Tara International Ltd.",
+    "vision": "To become the most trusted wellbeing partner in the UK and beyond, helping every individual live a healthier and more balanced life through personalised nutrition and expert guidance."
+  },
+  "leadership_and_team": [
+    {
+      "name": "Dr. Asta Ratna Prajapati (PhD)",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Dr. Rajan Bajracharya (FFPM)",
+      "role": "Founder and Director"
+    },
+    {
+      "name": "Anjali Bajracharya",
+      "role": "Founder and Director"
+    },
+    {
+      "name": "Dr. Santosh Pradhan (FRCEM)",
+      "role": "Director"
+    },
+    {
+      "name": "Bhavika Bhudia (Bsc. PG.Cert. RD)",
+      "role": "In-house Expert Nutritionist"
+    }
+  ],
+  "contact_details": {
+    "primary_email": "contact@nutriblendhealth.co.uk",
+    "support_email": "contact@nutriblendhealth.co.uk",
+    "address": "483 Green Lanes, London, N13 4BS, United Kingdom"
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/profile.php?id=61574905833382",
+    "instagram": "https://www.instagram.com/nutriblendhealth.uk?igsh=cmVrMm1yYWVoeWFx",
+    "linkedin": "https://www.linkedin.com/company/nutriblendhealth/about/?viewAsMember=true"
+  }
+}

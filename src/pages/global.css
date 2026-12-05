@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;700&display=swap');
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    font-family: "Comfortaa", sans-serif;
+  }
+
+  html,
+  body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+}
+
+.cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 2rem;
+  height: 2rem;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  transition: opacity 180ms ease;
+  will-change: transform;
+  isolation: isolate;
+}
+
+.cursor-follower--visible {
+  opacity: 1;
+}
+
+.cursor-follower__ring,
+.cursor-follower__dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  border-radius: 999px;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-follower__ring {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #fff;
+  background: transparent;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65);
+  mix-blend-mode: difference;
+  transition: width 250ms ease, height 250ms ease, background-color 250ms ease, border-color 250ms ease;
+}
+
+.cursor-follower__dot {
+  width: 0.35rem;
+  height: 0.35rem;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65);
+  mix-blend-mode: difference;
+  transition: transform 250ms ease, background-color 250ms ease;
+}
+
+.cursor-follower--interactive .cursor-follower__ring {
+  width: 170%;
+  height: 170%;
+  border-color: #fff;
+  background: transparent;
+}
+
+.cursor-follower--interactive .cursor-follower__dot {
+  background: #fff;
+  transform: translate(-50%, -50%) scale(1.35);
+}
+
+@media (pointer: coarse),
+(prefers-reduced-motion: reduce) {
+
+  .cursor-enabled body,
+  .cursor-enabled body * {
+    cursor: auto !important;
+  }
+
+  .cursor-follower {
+    display: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .cursor-enabled body,
+  .cursor-enabled body * {
+    cursor: none !important;
+  }
+}
