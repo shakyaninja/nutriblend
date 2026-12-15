@@ -324,7 +324,7 @@ export default function ParallaxSection({ products }: { products: Product[] }) {
 
                     <div className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#344b2f] px-5 py-3 text-sm font-bold text-white shadow-[0_10px_30px_rgba(52,75,47,0.18)] sm:text-base">
                         <span className="h-2 w-2 rounded-full bg-[#b9d395]" />
-                        Opening 15 December 2026
+                        Opening soon
                     </div>
                 </aside>
             </section>
