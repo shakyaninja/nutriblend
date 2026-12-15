@@ -12,7 +12,7 @@ import type { Product } from '@/lib/shopify'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const openingDate = new Date('2026-12-15T00:00:00Z').getTime()
+const openingDate = new Date('2027-01-01T00:00:00Z').getTime()
 
 function getCountdown() {
     const remaining = Math.max(0, openingDate - Date.now())
@@ -298,7 +298,7 @@ export default function ParallaxSection({ products }: { products: Product[] }) {
                     </h2>
                     <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#63705f] sm:text-base">
                         NutriBlend is growing with new features and a refreshed experience.
-                        Discover what&apos;s next on 15 December 2026.
+                        Discover what&apos;s next on 1 January 2027.
                     </p>
 
                     <div className="mx-auto mt-7 flex max-w-xl items-center justify-center gap-2 sm:gap-4">
