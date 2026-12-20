@@ -120,7 +120,7 @@ export default function ReturnsAndRefundsPage() {
 
                         <section>
                             <h2 className="text-2xl font-bold">Your personal information</h2>
-                            <p className="mt-4">We use only the information we need to find your order, handle your return, make your refund, investigate delivery or quality issues, prevent fraud and meet our legal and accounting duties. For how we use your data and your rights, see our Privacy Notice: [PRIVACY NOTICE URL].</p>
+                            <p className="mt-4">We use only the information we need to find your order, handle your return, make your refund, investigate delivery or quality issues, prevent fraud and meet our legal and accounting duties. For how we use your data and your rights, see our <a className="font-semibold underline underline-offset-4" href="/privacy-policy/">Privacy Notice</a>.</p>
                         </section>
 
                         <section>

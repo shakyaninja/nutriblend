@@ -39,6 +39,7 @@ export function Footer() {
               <a href="/product/" className="transition-colors hover:text-white">Products</a>
               <a href="#about" className="transition-colors hover:text-white">About {officialText(company.name)}</a>
               <a href="#contact" className="transition-colors hover:text-white">Get in touch</a>
+              <a href="/privacy-policy/" className="transition-colors hover:text-white">Privacy Notice</a>
               <a href="/returns-and-refunds/" className="transition-colors hover:text-white">Returns and Refund Policy</a>
             </nav>
           </div>
